@@ -1,3 +1,3 @@
-**Benchmarking Geometry Generation**  
+**Links to some useful Gists**  
 
-{% gist afe1021b8dfe563009b6  %}
+[Geometry Creation Benchmarking](https://gist.github.com/Castronova/afe1021b8dfe563009b6)
